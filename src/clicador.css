@@ -1,0 +1,71 @@
+html,body{
+          width: 100vw;
+          height: 100%;
+          padding: 0%;
+          margin: 0;
+          background-color: #222;
+          color: #FAFAFA;
+}
+
+body{
+    display: 500px;
+    align-items: center;
+    justify-content: center;
+}
+
+section{
+         width: 500px;
+         height:300px ;
+        background-color: rgba(10,10,10,0.5) ;
+        border:2px #444 solid ;
+        padding: 20px;
+         box-sizing: border-box;
+        border-radius: 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+}
+p{
+    text-align: center;
+    font-family: Arial;
+    font-size: 24px;
+}
+#quantidade-cliques{
+font-size: 42px;
+color: rgb(255, 0, 0);
+
+
+}
+
+button{
+        padding: 10px;
+        background-color: #912;
+        color: #999;
+        border-radius: 8px;
+        border: 0;
+        font-size: 24px;
+}
+button:hover{
+    background-color: rgb(252, 252, 252);
+    cursor: pointer;
+}
+
+button:active{
+    transform: scale(0.9);
+}
+
+
+.info-menor{
+    width: 100%;
+    
+
+
+
+
+
+
+
+
+}
+
